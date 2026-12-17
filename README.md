@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/dhruvpandyatech/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/dhruvpandyatech/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1463-cherry-pickup-ii](https://github.com/dhruvpandyatech/DSA/tree/master/1463-cherry-pickup-ii) |
+| [2742-painting-the-walls](https://github.com/dhruvpandyatech/DSA/tree/master/2742-painting-the-walls) |
 | [4024-nearest-available-drone](https://github.com/dhruvpandyatech/DSA/tree/master/4024-nearest-available-drone) |
 ## Enumeration
 |  |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/dhruvpandyatech/DSA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/dhruvpandyatech/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1463-cherry-pickup-ii](https://github.com/dhruvpandyatech/DSA/tree/master/1463-cherry-pickup-ii) |
+| [2742-painting-the-walls](https://github.com/dhruvpandyatech/DSA/tree/master/2742-painting-the-walls) |
 ## Memoization
 |  |
 | ------- |
