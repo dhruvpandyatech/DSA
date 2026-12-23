@@ -1,23 +1,22 @@
 class Solution {
 public:
-    void fn(int ind,int n,vector<int>& ds,vector<vector<int>>&ans,vector<int>&arr){
-      if(ind == n){
-        ans.push_back(ds);
+    void fn(int ind,vector<int>&arr,vector<vector<int>>&ans,vector<int>&nums,int n){
+        if(ind>=n){
+            ans.push_back(arr);
+            return;
+        }
+        arr.push_back(nums[ind]);
+        fn(ind+1,arr,ans,nums,n);
+        arr.pop_back();
+        fn(ind+1,arr,ans,nums,n);
         return;
-      }  
-      
-    //   take 
-        ds.push_back(arr[ind]);
-        fn(ind+1,n,ds,ans,arr);
-    //   not take 
-        ds.pop_back();
-        fn(ind+1,n,ds,ans,arr);
     }
     vector<vector<int>> subsets(vector<int>& nums) {
-        int n = nums.size();
-        vector<int> ds;
         vector<vector<int>> ans;
-        fn(0,n,ds,ans,nums);
+        int n = nums.size();
+        int ind = 0;
+        vector<int> arr;
+        fn(ind,arr,ans,nums,n);
         return ans;
     }
 };
